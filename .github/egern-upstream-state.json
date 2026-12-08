@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "fmz200/wool_scripts",
   "branch": "main",
-  "upstream_commit": "67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f",
+  "upstream_commit": "334390b79f16ca8d11c0086128190acfdec4838c",
   "mode": "merge-upstream",
-  "checked_at": "2026-12-06T20:43:50.394Z"
+  "checked_at": "2026-12-08T02:18:30.569Z"
 }
